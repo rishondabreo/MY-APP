@@ -1,0 +1,15 @@
+backend:
+  image:
+    repository: docker.io/rishond/backend
+    tag: v1
+  service:
+    type: ClusterIP
+    port: 3000
+
+frontend:
+  image:
+    repository: docker.io/rishond/frontend
+    tag: v1
+  service:
+    type: LoadBalancer
+    port: 80
